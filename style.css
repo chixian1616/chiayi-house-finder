@@ -1,0 +1,640 @@
+/* ==========================================================================
+   沈爸爸的嘉義找房網站 — 長輩友善、手機優先樣式表
+   設計原則：淺色溫暖護眼、字體放大（內文 >= 18px）、高對比、大按鈕好點擊
+   ========================================================================== */
+
+:root {
+  --bg-page: #f7f4ee;
+  --bg-header-start: #fffcf6;
+  --bg-header-end: #f2ebe0;
+  --bg-card: #ffffff;
+  --border-soft: #e3dacb;
+  --border-strong: #c9bca7;
+
+  --text-main: #1f1d1a;
+  --text-sub: #474139;
+  --text-muted: #5f584e;
+
+  --brand-green: #1b6b49;
+  --brand-green-dark: #145237;
+  --brand-green-light: #e7f4ed;
+
+  --rent-red: #c9321b;
+  --map-blue: #185a96;
+  --map-blue-light: #ebf4fc;
+
+  --badge-new: #d42b20;
+  --badge-window: #d45b12;
+  --badge-balcony: #1b784a;
+  --badge-area: #1b5ea8;
+
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --shadow-card: 0 6px 20px rgba(45, 35, 20, 0.08);
+  --shadow-btn: 0 3px 10px rgba(27, 107, 73, 0.18);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+  font-size: 19px;
+  line-height: 1.65;
+  color: var(--text-main);
+  background-color: var(--bg-page);
+}
+
+.container {
+  width: 100%;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* ==========================================================================
+   動態標題區
+   ========================================================================== */
+.site-header {
+  background: linear-gradient(180deg, var(--bg-header-start) 0%, var(--bg-header-end) 100%);
+  border-bottom: 2px solid var(--border-soft);
+  padding: 24px 0 22px;
+}
+
+.header-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+}
+
+.brand-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.house-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  animation: gentleFloat 4.2s ease-in-out infinite;
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.site-title {
+  margin: 0;
+  font-size: clamp(28px, 6.8vw, 40px);
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  line-height: 1.3;
+  /* 柔和、不刺眼的溫潤大地漸層流動 */
+  background: linear-gradient(
+    90deg,
+    #1c5c40 0%,
+    #2d7a56 32%,
+    #a84a20 65%,
+    #1c5c40 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gentleShimmer 9s ease-in-out infinite;
+}
+
+@keyframes gentleShimmer {
+  0% {
+    background-position: 0% center;
+  }
+  50% {
+    background-position: 100% center;
+  }
+  100% {
+    background-position: 0% center;
+  }
+}
+
+.greeting-text {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-main);
+  line-height: 1.5;
+  text-wrap: balance;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.greeting-count {
+  color: var(--rent-red);
+  font-size: 25px;
+  font-weight: 900;
+  padding: 0 3px;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background-color: #ffffff;
+  border: 2px solid #b9decb;
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #165438;
+  box-shadow: 0 2px 8px rgba(27, 107, 73, 0.08);
+}
+
+.live-dot {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background-color: #1fa85b;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 0 rgba(31, 168, 91, 0.55);
+  animation: livePulse 2.2s ease-in-out infinite;
+}
+
+@keyframes livePulse {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgba(31, 168, 91, 0.55);
+  }
+  50% {
+    opacity: 0.65;
+    box-shadow: 0 0 0 8px rgba(31, 168, 91, 0);
+  }
+}
+
+.criteria-note {
+  margin: 2px 0 0;
+  font-size: 18px;
+  color: var(--text-sub);
+  line-height: 1.5;
+}
+
+/* ==========================================================================
+   頂部一鍵大分類按鈕（手機版 2x2 大按鈕，好點不誤觸）
+   ========================================================================== */
+.main-content {
+  padding-top: 20px;
+  padding-bottom: 56px;
+}
+
+.filter-section {
+  margin-bottom: 22px;
+}
+
+.filter-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.filter-btn {
+  appearance: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 76px;
+  padding: 12px 6px;
+  border-radius: var(--radius-md);
+  border: 2.5px solid var(--border-strong);
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+  cursor: pointer;
+  transition: transform 0.12s ease, background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+  touch-action: manipulation;
+}
+
+.filter-btn:hover {
+  border-color: var(--brand-green);
+  background-color: #fafdf9;
+}
+
+.filter-btn:active {
+  transform: scale(0.98);
+}
+
+.filter-btn.active {
+  background-color: var(--brand-green);
+  border-color: var(--brand-green-dark);
+  color: #ffffff;
+  box-shadow: var(--shadow-btn);
+}
+
+.filter-label {
+  display: block;
+}
+
+.filter-count {
+  display: inline-block;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 1px 12px;
+  border-radius: 999px;
+  background-color: #f0ebe2;
+  color: var(--text-sub);
+}
+
+.filter-btn.active .filter-count {
+  background-color: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+.filter-summary {
+  margin: 14px 4px 0;
+  font-size: 18px;
+  color: var(--text-sub);
+  text-align: center;
+}
+
+/* ==========================================================================
+   房源卡片區（手機單欄，電腦雙欄，資訊精簡清楚）
+   ========================================================================== */
+.listing-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+}
+
+.house-card {
+  background-color: var(--bg-card);
+  border: 2px solid var(--border-soft);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+}
+
+.house-card.is-top-pick {
+  border-color: #df9a64;
+}
+
+.card-photo-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background-color: #eae3d5;
+  overflow: hidden;
+}
+
+.card-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-new-ribbon {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background-color: var(--badge-new);
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 900;
+  padding: 5px 14px;
+  border-radius: 999px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+}
+
+.card-body {
+  padding: 18px 18px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 14px;
+}
+
+/* 醒目標籤徽章 */
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.35;
+}
+
+.badge-new {
+  background-color: var(--badge-new);
+}
+
+.badge-window {
+  background-color: var(--badge-window);
+}
+
+.badge-balcony {
+  background-color: var(--badge-balcony);
+}
+
+.badge-area {
+  background-color: var(--badge-area);
+}
+
+/* 標題與超大租金 */
+.card-title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 900;
+  color: var(--text-main);
+  line-height: 1.45;
+  word-break: break-word;
+}
+
+.rent-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px;
+  background-color: #fff5f2;
+  border-left: 5px solid var(--rent-red);
+  padding: 10px 14px;
+  border-radius: 10px;
+}
+
+.rent-prefix {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--text-sub);
+}
+
+.rent-amount {
+  font-size: 32px;
+  font-weight: 900;
+  color: var(--rent-red);
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+
+.rent-unit {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--rent-red);
+}
+
+/* 關鍵資訊列表 */
+.info-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.info-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 19px;
+  color: var(--text-main);
+  line-height: 1.5;
+}
+
+.info-icon {
+  flex-shrink: 0;
+  width: 26px;
+  text-align: center;
+}
+
+.info-label {
+  color: var(--text-muted);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.info-value {
+  color: var(--text-main);
+  font-weight: 500;
+  word-break: break-word;
+}
+
+/* 卡片底部兩個大按鈕 */
+.card-actions {
+  margin-top: auto;
+  padding-top: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn-primary,
+.btn-map {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 56px;
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  font-family: inherit;
+  font-size: 19px;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.12s ease, background-color 0.16s ease;
+  touch-action: manipulation;
+}
+
+.btn-primary {
+  background-color: var(--brand-green);
+  color: #ffffff;
+  border: 2px solid var(--brand-green-dark);
+  box-shadow: var(--shadow-btn);
+}
+
+.btn-primary:hover {
+  background-color: var(--brand-green-dark);
+}
+
+.btn-primary:active,
+.btn-map:active {
+  transform: scale(0.985);
+}
+
+.btn-map {
+  background-color: var(--map-blue-light);
+  color: var(--map-blue);
+  border: 2px solid #96bfe6;
+}
+
+.btn-map:hover {
+  background-color: #dcebfa;
+}
+
+/* ==========================================================================
+   載入中 / 空狀態 / 載入更多 / 頁尾 / 回頂部
+   ========================================================================== */
+.state-box {
+  background-color: var(--bg-card);
+  border: 2px solid var(--border-soft);
+  border-radius: var(--radius-lg);
+  padding: 36px 20px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-sub);
+}
+
+.state-error {
+  border-color: #e6a89c;
+  color: var(--rent-red);
+}
+
+.empty-title {
+  margin: 0 0 8px;
+  font-size: 22px;
+  color: var(--text-main);
+}
+
+.empty-desc {
+  margin: 0 0 20px;
+  font-size: 19px;
+  font-weight: 500;
+  color: var(--text-sub);
+}
+
+.btn-retry {
+  max-width: 280px;
+  margin: 14px auto 0;
+}
+
+.load-more-wrap {
+  margin-top: 26px;
+  text-align: center;
+}
+
+.btn-load-more {
+  width: 100%;
+  max-width: 420px;
+  min-height: 60px;
+  padding: 14px 24px;
+  border-radius: var(--radius-md);
+  border: 2.5px solid var(--brand-green);
+  background-color: #ffffff;
+  color: var(--brand-green);
+  font-family: inherit;
+  font-size: 20px;
+  font-weight: 900;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.btn-load-more:hover {
+  background-color: var(--brand-green-light);
+}
+
+.site-footer {
+  border-top: 2px solid var(--border-soft);
+  background-color: #f0ebe0;
+  padding: 24px 0 90px;
+  text-align: center;
+  font-size: 18px;
+  color: var(--text-sub);
+}
+
+.site-footer p {
+  margin: 4px 0;
+}
+
+.sources-note {
+  color: var(--text-muted);
+}
+
+.back-to-top {
+  position: fixed;
+  right: 16px;
+  bottom: 20px;
+  z-index: 50;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 18px;
+  border-radius: 999px;
+  background-color: #2c261f;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+.back-to-top[hidden] {
+  display: none;
+}
+
+/* ==========================================================================
+   平板與電腦版自適應
+   ========================================================================== */
+@media (min-width: 720px) {
+  .filter-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+
+  .listing-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .site-footer {
+    padding-bottom: 32px;
+  }
+}
+
+/* 尊重系統「減少動態效果」偏好 */
+@media (prefers-reduced-motion: reduce) {
+  .house-icon,
+  .site-title,
+  .live-dot {
+    animation: none;
+  }
+  .site-title {
+    color: #1c5c40;
+    background: none;
+  }
+}

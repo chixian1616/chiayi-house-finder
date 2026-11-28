@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>沈爸爸的嘉義找房網站</title>
+  <meta name="description" content="專為沈爸爸整理的嘉義市西區與後站獨立套房找房網站，每 30 分鐘自動更新最新房源。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="top"></div>
+
+  <!-- 動態標題區 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-row">
+        <span class="house-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="46" height="46" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M8 30L32 10L56 30" stroke="#C95A2B" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M14 27V53C14 54.6569 15.3431 56 17 56H47C48.6569 56 50 54.6569 50 53V27" fill="#FFF7EC" stroke="#1E6B4B" stroke-width="4.5" stroke-linejoin="round"/>
+            <rect x="26" y="38" width="12" height="18" rx="2" fill="#1E6B4B"/>
+            <rect x="20" y="25" width="9" height="9" rx="2" fill="#F5B041" stroke="#C95A2B" stroke-width="2"/>
+            <rect x="35" y="25" width="9" height="9" rx="2" fill="#F5B041" stroke="#C95A2B" stroke-width="2"/>
+          </svg>
+        </span>
+        <h1 class="site-title">沈爸爸的嘉義找房網站</h1>
+      </div>
+
+      <p id="greetingText" class="greeting-text">
+        您好沈爸爸，正在為您整理嘉義最新好房...
+      </p>
+
+      <div class="status-pill" role="status" aria-live="polite">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span id="lastUpdatedText">最後更新時間：讀取中...</span>
+      </div>
+
+      <p class="criteria-note">
+        已自動幫您篩選：嘉義市（優先西區與後站）｜獨立套房｜月租 10,000 元以下
+      </p>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- 大顆、好點的一鍵分類按鈕 -->
+    <section class="filter-section" aria-label="房子快速分類">
+      <div class="filter-grid" id="filterButtons">
+        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">
+          <span class="filter-label">全部房子</span>
+          <span class="filter-count" id="countAll">-</span>
+        </button>
+        <button type="button" class="filter-btn" data-filter="new" aria-pressed="false">
+          <span class="filter-label">🔥 今日新房</span>
+          <span class="filter-count" id="countNew">-</span>
+        </button>
+        <button type="button" class="filter-btn" data-filter="sunny" aria-pressed="false">
+          <span class="filter-label">☀️ 有陽台/落地窗</span>
+          <span class="filter-count" id="countSunny">-</span>
+        </button>
+        <button type="button" class="filter-btn" data-filter="rear" aria-pressed="false">
+          <span class="filter-label">🚉 近嘉義後站</span>
+          <span class="filter-count" id="countRear">-</span>
+        </button>
+      </div>
+      <p id="filterSummary" class="filter-summary">
+        已將「今日新房、有落地窗/陽台、近後站與西區」優先排在最前面
+      </p>
+    </section>
+
+    <!-- 房源列表區 -->
+    <section aria-label="嘉義租屋清單">
+      <div id="loadingBox" class="state-box">
+        正在載入嘉義最新房源，請稍候一下...
+      </div>
+
+      <div id="errorBox" class="state-box state-error" hidden>
+        <p id="errorMessage">暫時無法讀取房源資料，請稍後再重新整理網頁。</p>
+        <button type="button" class="btn-primary btn-retry" id="retryBtn">重新讀取資料</button>
+      </div>
+
+      <div id="emptyBox" class="state-box" hidden>
+        <p class="empty-title">這個分類目前暫時沒有符合的房子</p>
+        <p class="empty-desc">系統每 30 分鐘會自動找新房，您可以先點下方按鈕看其他好房！</p>
+        <button type="button" class="btn-primary btn-retry" id="resetFilterBtn">看全部房子</button>
+      </div>
+
+      <div id="listingGrid" class="listing-grid"></div>
+
+      <div id="loadMoreWrap" class="load-more-wrap" hidden>
+        <button type="button" id="loadMoreBtn" class="btn-load-more">
+          顯示更多房子
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>沈爸爸的嘉義找房網站 · 每 30 分鐘自動更新最新房源</p>
+      <p id="sourcesNote" class="sources-note">資料來源：591 租屋網、好房網、樂屋網</p>
+    </div>
+  </footer>
+
+  <!-- 回頂部大按鈕，方便長輩一鍵回到上方選分類 -->
+  <a href="#top" id="backToTop" class="back-to-top" aria-label="回到頁面頂部" hidden>
+    ⬆️ 回上面選分類
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>

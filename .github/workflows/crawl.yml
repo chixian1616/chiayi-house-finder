@@ -1,0 +1,48 @@
+name: 自動更新嘉義房源資料
+
+on:
+  schedule:
+    # 每 30 分鐘自動執行一次
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: crawl-chiayi-houses
+  cancel-in-progress: false
+
+jobs:
+  crawl-and-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 取得最新程式碼
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: 設定 Python 環境
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: 安裝必要套件
+        run: pip install -r requirements.txt
+
+      - name: 執行嘉義找房爬蟲
+        run: python scraper.py
+
+      - name: 若房源資料有變動則自動提交並推送
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git diff --quiet -- data.json; then
+            TW_TIME=$(TZ="Asia/Taipei" date "+%Y/%m/%d %H:%M")
+            git add data.json
+            git commit -m "chore: 自動更新嘉義房源資料 (${TW_TIME} 台灣時間)"
+            git push origin HEAD:main
+          else
+            echo "data.json 無變動，略過 commit。"
+          fi
