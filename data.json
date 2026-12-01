@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026/11/30 20:04",
-  "total_count": 103,
+  "last_updated": "2026/12/01 10:53",
+  "total_count": 105,
   "sources_status": {
     "591租屋網": {
       "ok": true,
-      "count": 81,
-      "note": "成功抓取 81 筆"
+      "count": 80,
+      "note": "成功抓取 80 筆"
     },
     "好房網": {
       "ok": true,
@@ -24,7 +24,7 @@
       "source": "591租屋網",
       "title": "【自由路套房】四樓有陽台三米面寬， 資格限定台積電員工",
       "url": "https://rent.591.com.tw/22418971",
-      "image": "https://img2.591.com.tw/house/2025/02/15/173960120033448807.jpg!510x400.jpg",
+      "image": "https://img1.591.com.tw/house/2025/02/15/173960120033448807.jpg!510x400.jpg",
       "rent": 7600,
       "size": "7坪",
       "floor": "4F/5F",
@@ -41,7 +41,7 @@
         "有陽台",
         "可短租"
       ],
-      "updated_text": "3天前更新",
+      "updated_text": "4天前更新",
       "has_balcony": true,
       "has_floor_window": true,
       "is_west_district": true,
@@ -49,7 +49,7 @@
       "is_new": true,
       "score": 295,
       "first_seen_date": "2026-11-29",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -57,7 +57,7 @@
       "source": "591租屋網",
       "title": "後火車站商圈｜低樓層套房、有獨立陽台及洗衣機、廁所對外窗",
       "url": "https://rent.591.com.tw/22431647",
-      "image": "https://img2.591.com.tw/house/2026/11/30/179603233230443600.jpg!510x400.jpg",
+      "image": "https://img1.591.com.tw/house/2026/11/30/179603233230443600.jpg!510x400.jpg",
       "rent": 6500,
       "size": "5坪",
       "floor": "2F/4F",
@@ -74,7 +74,7 @@
         "可養寵物",
         "有陽台"
       ],
-      "updated_text": "3小時內更新",
+      "updated_text": "18小時內更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": true,
@@ -82,7 +82,7 @@
       "is_new": true,
       "score": 245,
       "first_seen_date": "2026-11-30",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -90,7 +90,7 @@
       "source": "591租屋網",
       "title": "後火車站商圈｜低樓層套房、有獨立洗衣機、廁所有對外窗",
       "url": "https://rent.591.com.tw/22431774",
-      "image": "https://img1.591.com.tw/house/2026/11/30/179603335009878705.jpg!510x400.jpg",
+      "image": "https://img2.591.com.tw/house/2026/11/30/179603335009878705.jpg!510x400.jpg",
       "rent": 6500,
       "size": "4坪",
       "floor": "2F/4F",
@@ -107,7 +107,7 @@
         "可養寵物",
         "有陽台"
       ],
-      "updated_text": "2小時內更新",
+      "updated_text": "17小時內更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": true,
@@ -115,7 +115,7 @@
       "is_new": true,
       "score": 245,
       "first_seen_date": "2026-11-30",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -123,7 +123,7 @@
       "source": "591租屋網",
       "title": "後火車站商圈｜獨立揚台及洗衣機、廁所乾濕分離有對外窗",
       "url": "https://rent.591.com.tw/22431812",
-      "image": "https://img2.591.com.tw/house/2026/11/30/179603363976510404.jpg!510x400.jpg",
+      "image": "https://img1.591.com.tw/house/2026/11/30/179603363976510404.jpg!510x400.jpg",
       "rent": 8500,
       "size": "7坪",
       "floor": "3F/4F",
@@ -140,7 +140,7 @@
         "可養寵物",
         "有陽台"
       ],
-      "updated_text": "2小時內更新",
+      "updated_text": "17小時內更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": true,
@@ -148,7 +148,7 @@
       "is_new": true,
       "score": 245,
       "first_seen_date": "2026-11-30",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -172,7 +172,7 @@
         "隨時可遷入",
         "有陽台"
       ],
-      "updated_text": "5分鐘內更新",
+      "updated_text": "3小時內更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": true,
@@ -180,7 +180,7 @@
       "is_new": true,
       "score": 245,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -205,7 +205,7 @@
         "可養寵物",
         "有陽台"
       ],
-      "updated_text": "3小時內更新",
+      "updated_text": "18小時內更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": true,
@@ -213,7 +213,40 @@
       "is_new": true,
       "score": 245,
       "first_seen_date": "2026-11-30",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
+      "detail_checked": true
+    },
+    {
+      "id": "591_22295319",
+      "source": "591租屋網",
+      "title": "嘉基/地院/市政府/嘉大-忠孝路民權路口(可租補)請詳讀內文",
+      "url": "https://rent.591.com.tw/22295319",
+      "image": "https://img1.591.com.tw/video/cover/2026-07-01/3146959.png!1000x.water2.png",
+      "rent": 5000,
+      "size": "8坪",
+      "floor": "2F/6F",
+      "room_type": "獨立套房",
+      "district": "嘉義市東區",
+      "address": "東區-忠孝路",
+      "map_query": "嘉義市東區忠孝路",
+      "landmark": "距中央噴水站 508公尺",
+      "tags": [
+        "屋主直租",
+        "影片賞屋",
+        "租金補貼",
+        "可報稅",
+        "拎包入住",
+        "近商圈"
+      ],
+      "updated_text": "2小時內更新",
+      "has_balcony": true,
+      "has_floor_window": true,
+      "is_west_district": false,
+      "is_rear_station": false,
+      "is_new": true,
+      "score": 220,
+      "first_seen_date": "2026-11-28",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -233,7 +266,7 @@
       "tags": [
         "獨立衛浴"
       ],
-      "updated_text": "3小時前",
+      "updated_text": "1分鐘前",
       "has_balcony": true,
       "has_floor_window": true,
       "is_west_district": false,
@@ -241,7 +274,7 @@
       "is_new": true,
       "score": 220,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -261,7 +294,7 @@
       "tags": [
         "獨立衛浴"
       ],
-      "updated_text": "3小時前",
+      "updated_text": "1分鐘前",
       "has_balcony": true,
       "has_floor_window": true,
       "is_west_district": false,
@@ -269,7 +302,7 @@
       "is_new": true,
       "score": 220,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -294,7 +327,7 @@
         "隨時可遷入",
         "可開伙"
       ],
-      "updated_text": "24小時內更新",
+      "updated_text": "2天前更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -302,7 +335,7 @@
       "is_new": true,
       "score": 215,
       "first_seen_date": "2026-11-30",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -326,7 +359,7 @@
         "隨時可遷入",
         "有陽台"
       ],
-      "updated_text": "7小時內更新",
+      "updated_text": "22小時內更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -334,40 +367,7 @@
       "is_new": true,
       "score": 215,
       "first_seen_date": "2026-11-30",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
-      "detail_checked": true
-    },
-    {
-      "id": "591_22384777",
-      "source": "591租屋網",
-      "title": "獨陽臺🌞6.94坪🌞超值選擇|忠義街",
-      "url": "https://rent.591.com.tw/22384777",
-      "image": "https://img2.591.com.tw/house/2026/11/21/179520136528005009.jpg!510x400.jpg",
-      "rent": 6500,
-      "size": "6.9坪",
-      "floor": "2F/5F",
-      "room_type": "獨立套房",
-      "district": "嘉義市西區",
-      "address": "西區-忠義街3巷",
-      "map_query": "嘉義市西區忠義街3巷",
-      "landmark": "距新光三越遠東站 496公尺",
-      "tags": [
-        "租金補貼",
-        "拎包入住",
-        "近商圈",
-        "有電梯",
-        "隨時可遷入",
-        "有陽台"
-      ],
-      "updated_text": "3小時內更新",
-      "has_balcony": true,
-      "has_floor_window": false,
-      "is_west_district": true,
-      "is_rear_station": false,
-      "is_new": true,
-      "score": 208,
-      "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -392,7 +392,7 @@
         "有電梯",
         "隨時可遷入"
       ],
-      "updated_text": "10小時內更新",
+      "updated_text": "昨日更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": true,
@@ -400,7 +400,7 @@
       "is_new": true,
       "score": 208,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -424,7 +424,7 @@
         "隨時可遷入",
         "有陽台"
       ],
-      "updated_text": "5分鐘內更新",
+      "updated_text": "3小時內更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": true,
@@ -432,7 +432,7 @@
       "is_new": true,
       "score": 208,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -457,7 +457,7 @@
         "有電梯",
         "隨時可遷入"
       ],
-      "updated_text": "5天前更新",
+      "updated_text": "6天前更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": true,
@@ -465,32 +465,30 @@
       "is_new": true,
       "score": 208,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
-      "id": "591_22401481",
+      "id": "591_22295788",
       "source": "591租屋網",
-      "title": "近博愛國小/車站/耐斯/嘉基/電梯套房",
-      "url": "https://rent.591.com.tw/22401481",
-      "image": "https://img2.591.com.tw/house/2013/03/01/136212819004628007.jpg!510x400.jpg",
-      "rent": 6700,
-      "size": "6坪",
-      "floor": "3F/8F",
+      "title": "電梯獨立套房",
+      "url": "https://rent.591.com.tw/22295788",
+      "image": "https://img1.591.com.tw/house/2019/05/29/155912389226408300.jpg!510x400.jpg",
+      "rent": 5900,
+      "size": "4.5坪",
+      "floor": "5F/6F",
       "room_type": "獨立套房",
       "district": "嘉義市西區",
-      "address": "西區-松江一街2號",
-      "map_query": "嘉義市西區松江一街2號",
-      "landmark": "距北香湖公園 319公尺",
+      "address": "西區-八德路",
+      "map_query": "嘉義市西區八德路",
+      "landmark": "距世賢八德 531公尺",
       "tags": [
-        "屋主直租",
-        "新上架",
-        "租金補貼",
-        "近商圈",
+        "拎包入住",
         "有電梯",
-        "隨時可遷入"
+        "隨時可遷入",
+        "免管理費"
       ],
-      "updated_text": "5分鐘內更新",
+      "updated_text": "3小時內更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": true,
@@ -498,7 +496,7 @@
       "is_new": true,
       "score": 203,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -506,7 +504,7 @@
       "source": "591租屋網",
       "title": "💗開店自住皆適宜💗鄰近嘉義大學💗臨近市場商圈💗",
       "url": "https://rent.591.com.tw/22427361",
-      "image": "https://img1.591.com.tw/house/2026/07/27/178511762035904605.jpg!510x400.jpg",
+      "image": "https://img2.591.com.tw/house/2026/07/27/178511762035904605.jpg!510x400.jpg",
       "rent": 10000,
       "size": "14坪",
       "floor": "1F/1F",
@@ -523,7 +521,7 @@
         "可養寵物",
         "免管理費"
       ],
-      "updated_text": "10小時內更新",
+      "updated_text": "昨日更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": true,
@@ -531,36 +529,7 @@
       "is_new": true,
       "score": 201,
       "first_seen_date": "2026-11-30",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
-      "detail_checked": true
-    },
-    {
-      "id": "591_22323876",
-      "source": "591租屋網",
-      "title": "嘉義市西區重慶路全新套房",
-      "url": "https://rent.591.com.tw/22323876",
-      "image": "https://img1.591.com.tw/house/2026/11/30/179601207044570609.jpg!510x400.jpg",
-      "rent": 7000,
-      "size": "7.6坪",
-      "floor": "4F/4F",
-      "room_type": "獨立套房",
-      "district": "嘉義市西區",
-      "address": "興嘉首席 西區-重慶路",
-      "map_query": "興嘉首席 嘉義市西區重慶路",
-      "landmark": "",
-      "tags": [
-        "拎包入住",
-        "有陽台"
-      ],
-      "updated_text": "8小時內更新",
-      "has_balcony": true,
-      "has_floor_window": false,
-      "is_west_district": true,
-      "is_rear_station": false,
-      "is_new": true,
-      "score": 200,
-      "first_seen_date": "2026-11-30",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -581,7 +550,7 @@
         "新上架",
         "隨時可遷入"
       ],
-      "updated_text": "4天前更新",
+      "updated_text": "5天前更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": true,
@@ -589,7 +558,38 @@
       "is_new": true,
       "score": 195,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
+      "detail_checked": true
+    },
+    {
+      "id": "591_22310732",
+      "source": "591租屋網",
+      "title": "北興街(可短租)近後火車站套房出租",
+      "url": "https://rent.591.com.tw/22310732",
+      "image": "https://img1.591.com.tw/house/2019/01/06/154678201861353805.jpg!510x400.jpg",
+      "rent": 6900,
+      "size": "10坪",
+      "floor": "4F/4F",
+      "room_type": "獨立套房",
+      "district": "嘉義市西區",
+      "address": "西區-北興街364號",
+      "map_query": "嘉義市西區北興街364號",
+      "landmark": "距嘉義市轉運中心 772公尺",
+      "tags": [
+        "屋主直租",
+        "拎包入住",
+        "隨時可遷入",
+        "可短租"
+      ],
+      "updated_text": "26分鐘內更新",
+      "has_balcony": false,
+      "has_floor_window": false,
+      "is_west_district": true,
+      "is_rear_station": true,
+      "is_new": true,
+      "score": 195,
+      "first_seen_date": "2026-11-28",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -613,7 +613,7 @@
         "隨時可遷入",
         "免管理費"
       ],
-      "updated_text": "4天前更新",
+      "updated_text": "5天前更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": true,
@@ -621,7 +621,7 @@
       "is_new": true,
       "score": 195,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -629,7 +629,7 @@
       "source": "591租屋網",
       "title": "兆基社會住宅🏠近嘉大蘭潭校區大套房，有陽台可租補",
       "url": "https://rent.591.com.tw/22291006",
-      "image": "https://img1.591.com.tw/house/2026/11/04/179378212365194303.jpg!510x400.jpg",
+      "image": "https://img2.591.com.tw/house/2026/11/04/179378212365194303.jpg!510x400.jpg",
       "rent": 5500,
       "size": "10.6坪",
       "floor": "6F/16F",
@@ -646,7 +646,7 @@
         "有電梯",
         "隨時可遷入"
       ],
-      "updated_text": "10小時內更新",
+      "updated_text": "昨日更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -654,7 +654,7 @@
       "is_new": true,
       "score": 178,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -679,7 +679,7 @@
         "隨時可遷入",
         "有陽台"
       ],
-      "updated_text": "24小時內更新",
+      "updated_text": "2天前更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -687,40 +687,40 @@
       "is_new": true,
       "score": 178,
       "first_seen_date": "2026-11-30",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
-      "id": "591_22204057",
+      "id": "591_22363869",
       "source": "591租屋網",
-      "title": "兆基社會住宅🏠近學區、夜市陽台套房，可租補",
-      "url": "https://rent.591.com.tw/22204057",
-      "image": "https://img1.591.com.tw/house/2026/10/19/179239498587427802.jpg!510x400.jpg",
-      "rent": 7000,
-      "size": "9.7坪",
-      "floor": "4F/20F",
+      "title": "下樓就全家！走路到夜市🏠全配電梯套房（包水/網/清潔）",
+      "url": "https://rent.591.com.tw/22363869",
+      "image": "https://img1.591.com.tw/house/2026/06/30/178279057006435401.jpg!510x400.jpg",
+      "rent": 8500,
+      "size": "7坪",
+      "floor": "2F/6F",
       "room_type": "獨立套房",
       "district": "嘉義市東區",
-      "address": "東區-彌陀路",
-      "map_query": "嘉義市東區彌陀路",
-      "landmark": "距嘉義縣公車大雅站 960公尺",
+      "address": "東區-立仁路",
+      "map_query": "嘉義市東區立仁路",
+      "landmark": "",
       "tags": [
         "新上架",
-        "免服務費",
-        "拎包入住",
-        "近商圈",
-        "有電梯",
-        "隨時可遷入"
+        "租金補貼",
+        "隨時可遷入",
+        "可開伙",
+        "可養寵物",
+        "有陽台"
       ],
-      "updated_text": "10小時內更新",
+      "updated_text": "12小時內更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
       "is_rear_station": false,
       "is_new": true,
       "score": 178,
-      "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "first_seen_date": "2026-12-01",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -728,7 +728,7 @@
       "source": "591租屋網",
       "title": "北歐風精緻裝潢電梯套房好評出租中",
       "url": "https://rent.591.com.tw/22302504",
-      "image": "https://img1.591.com.tw/house/2024/04/22/171378788678948904.jpg!510x400.jpg",
+      "image": "https://img2.591.com.tw/house/2024/04/22/171378788678948904.jpg!510x400.jpg",
       "rent": 8600,
       "size": "10坪",
       "floor": "2F/5F",
@@ -744,7 +744,7 @@
         "隨時可遷入",
         "有陽台"
       ],
-      "updated_text": "5分鐘內更新",
+      "updated_text": "3小時內更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -752,7 +752,40 @@
       "is_new": true,
       "score": 178,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
+      "detail_checked": true
+    },
+    {
+      "id": "591_22432562",
+      "source": "591租屋網",
+      "title": "蘭潭DC高級套房",
+      "url": "https://rent.591.com.tw/22432562",
+      "image": "https://img2.591.com.tw/house/2024/12/24/173503388258521200.jpg!510x400.jpg",
+      "rent": 8800,
+      "size": "9坪",
+      "floor": "8F/13F",
+      "room_type": "獨立套房",
+      "district": "嘉義市東區",
+      "address": "蘭潭DC 東區-小雅路",
+      "map_query": "蘭潭DC 嘉義市東區小雅路",
+      "landmark": "距蘭潭國小 251公尺",
+      "tags": [
+        "屋主直租",
+        "新上架",
+        "拎包入住",
+        "近商圈",
+        "有電梯",
+        "隨時可遷入"
+      ],
+      "updated_text": "3小時內更新",
+      "has_balcony": true,
+      "has_floor_window": false,
+      "is_west_district": false,
+      "is_rear_station": false,
+      "is_new": true,
+      "score": 178,
+      "first_seen_date": "2026-12-01",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -760,7 +793,7 @@
       "source": "591租屋網",
       "title": "蘭潭DC18坪套房家電家具全新",
       "url": "https://rent.591.com.tw/22287933?is_ai_video=1",
-      "image": "https://img2.591.com.tw/house/2026/11/04/179375884593426005.jpg!1000x.water2.jpg",
+      "image": "https://img1.591.com.tw/house/2026/11/04/179375884593426005.jpg!1000x.water2.jpg",
       "rent": 10000,
       "size": "12坪",
       "floor": "5F/16F",
@@ -777,7 +810,7 @@
         "隨時可遷入",
         "可開伙"
       ],
-      "updated_text": "5分鐘內更新",
+      "updated_text": "3小時內更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -785,7 +818,7 @@
       "is_new": true,
       "score": 178,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -793,7 +826,7 @@
       "source": "591租屋網",
       "title": "彌陀路電梯套房｜近嘉工、嘉大、體育館、垂楊路，獨立洗衣機陽台",
       "url": "https://rent.591.com.tw/22431744",
-      "image": "https://img2.591.com.tw/house/2026/10/22/179263361848239409.jpg!510x400.jpg",
+      "image": "https://img1.591.com.tw/house/2026/10/22/179263361848239409.jpg!510x400.jpg",
       "rent": 10000,
       "size": "9坪",
       "floor": "6F/6F",
@@ -810,7 +843,7 @@
         "有電梯",
         "隨時可遷入"
       ],
-      "updated_text": "2小時內更新",
+      "updated_text": "17小時內更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -818,7 +851,7 @@
       "is_new": true,
       "score": 178,
       "first_seen_date": "2026-11-30",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -838,7 +871,7 @@
       "tags": [
         "獨立衛浴"
       ],
-      "updated_text": "3小時前",
+      "updated_text": "1分鐘前",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -846,7 +879,7 @@
       "is_new": true,
       "score": 176,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -868,7 +901,7 @@
         "隨時可遷入",
         "有陽台"
       ],
-      "updated_text": "5分鐘內更新",
+      "updated_text": "3小時內更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -876,7 +909,7 @@
       "is_new": true,
       "score": 176,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -900,7 +933,7 @@
         "有電梯",
         "隨時可遷入"
       ],
-      "updated_text": "5分鐘內更新",
+      "updated_text": "3小時內更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": false,
@@ -908,7 +941,7 @@
       "is_new": true,
       "score": 173,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -928,7 +961,7 @@
       "tags": [
         "獨立衛浴"
       ],
-      "updated_text": "3小時前",
+      "updated_text": "1分鐘前",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -936,7 +969,7 @@
       "is_new": true,
       "score": 170,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -956,7 +989,7 @@
       "tags": [
         "獨立衛浴"
       ],
-      "updated_text": "3小時前",
+      "updated_text": "60分鐘前",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -964,7 +997,7 @@
       "is_new": true,
       "score": 170,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -989,7 +1022,7 @@
         "有陽台",
         "免管理費"
       ],
-      "updated_text": "5分鐘內更新",
+      "updated_text": "3小時內更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -997,7 +1030,7 @@
       "is_new": true,
       "score": 170,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1017,7 +1050,7 @@
       "tags": [
         "獨立衛浴"
       ],
-      "updated_text": "3小時前",
+      "updated_text": "1分鐘前",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -1025,7 +1058,7 @@
       "is_new": true,
       "score": 170,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1033,7 +1066,7 @@
       "source": "591租屋網",
       "title": "好事多旁健身套房",
       "url": "https://rent.591.com.tw/22413764",
-      "image": "https://img1.591.com.tw/video/cover/2026-10-22/3292354.png!1000x.water2.png",
+      "image": "https://img2.591.com.tw/video/cover/2026-10-22/3292354.png!1000x.water2.png",
       "rent": 7500,
       "size": "8坪",
       "floor": "4F/5F",
@@ -1050,7 +1083,7 @@
         "隨時可遷入",
         "有陽台"
       ],
-      "updated_text": "4天前更新",
+      "updated_text": "5天前更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -1058,7 +1091,7 @@
       "is_new": true,
       "score": 170,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1082,7 +1115,7 @@
         "有陽台",
         "免管理費"
       ],
-      "updated_text": "4天前更新",
+      "updated_text": "5天前更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -1090,7 +1123,7 @@
       "is_new": true,
       "score": 170,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1098,7 +1131,7 @@
       "source": "591租屋網",
       "title": "近後庄商圈｜立仁路、低樓層套房、獨立陽台及洗衣機、廁所對外窗",
       "url": "https://rent.591.com.tw/22431290",
-      "image": "https://img1.591.com.tw/house/2026/11/23/179541724838994408.jpg!510x400.jpg",
+      "image": "https://img2.591.com.tw/house/2026/11/23/179541724838994408.jpg!510x400.jpg",
       "rent": 10000,
       "size": "9坪",
       "floor": "2F/5F",
@@ -1115,7 +1148,7 @@
         "可養寵物",
         "有陽台"
       ],
-      "updated_text": "3小時內更新",
+      "updated_text": "18小時內更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -1123,7 +1156,7 @@
       "is_new": true,
       "score": 170,
       "first_seen_date": "2026-11-30",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1131,7 +1164,7 @@
       "source": "591租屋網",
       "title": "火車站前全新裝潢精品套房",
       "url": "https://rent.591.com.tw/22383045",
-      "image": "https://img1.591.com.tw/house/2014/03/16/139496707002867806.jpg!510x400.jpg",
+      "image": "https://img2.591.com.tw/house/2014/03/16/139496707002867806.jpg!510x400.jpg",
       "rent": 7600,
       "size": "9坪",
       "floor": "5F/6F",
@@ -1147,7 +1180,7 @@
         "有電梯",
         "隨時可遷入"
       ],
-      "updated_text": "5分鐘內更新",
+      "updated_text": "3小時內更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": true,
@@ -1155,7 +1188,7 @@
       "is_new": true,
       "score": 168,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1163,7 +1196,7 @@
       "source": "591租屋網",
       "title": "（禁寵）超便利｜嘉義市火車站健身工廠旁",
       "url": "https://rent.591.com.tw/22286965",
-      "image": "https://img1.591.com.tw/house/2026/11/13/179456052384120506.png!510x400.png",
+      "image": "https://img2.591.com.tw/house/2026/11/13/179456052384120506.png!510x400.png",
       "rent": 7500,
       "size": "6坪",
       "floor": "2F/6F",
@@ -1177,7 +1210,7 @@
         "有電梯",
         "隨時可遷入"
       ],
-      "updated_text": "5分鐘內更新",
+      "updated_text": "3小時內更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": true,
@@ -1185,7 +1218,40 @@
       "is_new": true,
       "score": 158,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
+      "detail_checked": true
+    },
+    {
+      "id": "591_22358118",
+      "source": "591租屋網",
+      "title": "✨星鴻租管✨金財神大樓｜溫馨大套房｜可租補免服務費",
+      "url": "https://rent.591.com.tw/22358118",
+      "image": "https://img2.591.com.tw/house/2026/11/04/179375699074926900.jpg!510x400.jpg",
+      "rent": 10000,
+      "size": "10坪",
+      "floor": "9F/10F",
+      "room_type": "獨立套房",
+      "district": "嘉義市西區",
+      "address": "西區-西榮街",
+      "map_query": "嘉義市西區西榮街",
+      "landmark": "距嘉義客運中山站 353公尺",
+      "tags": [
+        "免服務費",
+        "可報稅",
+        "拎包入住",
+        "近商圈",
+        "有電梯",
+        "隨時可遷入"
+      ],
+      "updated_text": "2小時內更新",
+      "has_balcony": false,
+      "has_floor_window": false,
+      "is_west_district": true,
+      "is_rear_station": false,
+      "is_new": true,
+      "score": 158,
+      "first_seen_date": "2026-11-28",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1210,7 +1276,7 @@
         "拎包入住",
         "隨時可遷入"
       ],
-      "updated_text": "5分鐘內更新",
+      "updated_text": "3小時內更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": true,
@@ -1218,7 +1284,7 @@
       "is_new": true,
       "score": 156,
       "first_seen_date": "2026-11-30",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1226,7 +1292,7 @@
       "source": "591租屋網",
       "title": "超優質光纖套房",
       "url": "https://rent.591.com.tw/22399000",
-      "image": "https://img2.591.com.tw/house/2021/10/04/163334425602355090.jpg!510x400.jpg",
+      "image": "https://img1.591.com.tw/house/2021/10/04/163334425602355090.jpg!510x400.jpg",
       "rent": 6000,
       "size": "9坪",
       "floor": "4F/4F",
@@ -1237,12 +1303,11 @@
       "landmark": "距新光三越遠東站 467公尺",
       "tags": [
         "屋主直租",
-        "新上架",
         "租金補貼",
         "近商圈",
         "隨時可遷入"
       ],
-      "updated_text": "5分鐘內更新",
+      "updated_text": "3小時內更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": true,
@@ -1250,7 +1315,7 @@
       "is_new": true,
       "score": 150,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1269,9 +1334,10 @@
       "landmark": "距新光三越遠東站 623公尺",
       "tags": [
         "屋主直租",
-        "新上架"
+        "新上架",
+        "隨時可遷入"
       ],
-      "updated_text": "10小時內更新",
+      "updated_text": "昨日更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": true,
@@ -1279,7 +1345,7 @@
       "is_new": true,
       "score": 150,
       "first_seen_date": "2026-11-30",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1304,7 +1370,7 @@
         "近商圈",
         "隨時可遷入"
       ],
-      "updated_text": "7小時內更新",
+      "updated_text": "22小時內更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": true,
@@ -1312,7 +1378,7 @@
       "is_new": true,
       "score": 150,
       "first_seen_date": "2026-11-30",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1335,7 +1401,7 @@
         "隨時可遷入",
         "免管理費"
       ],
-      "updated_text": "5分鐘內更新",
+      "updated_text": "3小時內更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": false,
@@ -1343,7 +1409,7 @@
       "is_new": true,
       "score": 134,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1351,7 +1417,7 @@
       "source": "591租屋網",
       "title": "全新套房位於市中心.交通方便.",
       "url": "https://rent.591.com.tw/22347673",
-      "image": "https://img1.591.com.tw/house/2013/08/24/137735580354597207.jpg!510x400.jpg",
+      "image": "https://img2.591.com.tw/house/2013/08/24/137735580354597207.jpg!510x400.jpg",
       "rent": 5000,
       "size": "6坪",
       "floor": "5F/6F",
@@ -1366,7 +1432,7 @@
         "隨時可遷入",
         "可短租"
       ],
-      "updated_text": "5分鐘內更新",
+      "updated_text": "3小時內更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": false,
@@ -1374,7 +1440,7 @@
       "is_new": true,
       "score": 128,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1382,7 +1448,7 @@
       "source": "591租屋網",
       "title": "台林街｜近嘉基、好事多、一樓套房、有垃圾集中處理",
       "url": "https://rent.591.com.tw/22431834",
-      "image": "https://img2.591.com.tw/house/2026/11/30/179603384988600101.jpg!510x400.jpg",
+      "image": "https://img1.591.com.tw/house/2026/11/30/179603384988600101.jpg!510x400.jpg",
       "rent": 5000,
       "size": "7坪",
       "floor": "1F/3F",
@@ -1398,7 +1464,7 @@
         "近商圈",
         "可養寵物"
       ],
-      "updated_text": "2小時內更新",
+      "updated_text": "17小時內更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": false,
@@ -1406,7 +1472,7 @@
       "is_new": true,
       "score": 126,
       "first_seen_date": "2026-11-30",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1431,7 +1497,7 @@
         "隨時可遷入",
         "南北通透"
       ],
-      "updated_text": "5分鐘內更新",
+      "updated_text": "3小時內更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": false,
@@ -1439,7 +1505,7 @@
       "is_new": true,
       "score": 126,
       "first_seen_date": "2026-11-30",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1447,7 +1513,7 @@
       "source": "591租屋網",
       "title": "兆基🏡學區旁機能小透天，可寵可租補",
       "url": "https://rent.591.com.tw/21815537",
-      "image": "https://img1.591.com.tw/house/2026/08/12/178649547791736306.jpg!510x400.jpg",
+      "image": "https://img2.591.com.tw/house/2026/08/12/178649547791736306.jpg!510x400.jpg",
       "rent": 10000,
       "size": "4.8坪",
       "floor": "1F/2F",
@@ -1464,7 +1530,7 @@
         "拎包入住",
         "隨時可遷入"
       ],
-      "updated_text": "10小時內更新",
+      "updated_text": "昨日更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": false,
@@ -1472,7 +1538,7 @@
       "is_new": true,
       "score": 126,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1480,7 +1546,7 @@
       "source": "591租屋網",
       "title": "嘉義後火車站，獨立陽台洗衣機，离台积電AP7厰近！",
       "url": "https://rent.591.com.tw/22383532",
-      "image": "https://img1.591.com.tw/house/2026/06/28/178264428351039107.jpg!510x400.jpg",
+      "image": "https://img2.591.com.tw/house/2026/06/28/178264428351039107.jpg!510x400.jpg",
       "rent": 7500,
       "size": "8坪",
       "floor": "3F/4F",
@@ -1496,7 +1562,7 @@
         "有陽台",
         "免管理費"
       ],
-      "updated_text": "3天前更新",
+      "updated_text": "4天前更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": true,
@@ -1504,7 +1570,7 @@
       "is_new": false,
       "score": 125,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1602,37 +1668,6 @@
       "detail_checked": true
     },
     {
-      "id": "591_22399646",
-      "source": "591租屋網",
-      "title": "頂級歐風精緻套房(近嘉大.嘉工.嘉中)",
-      "url": "https://rent.591.com.tw/22399646",
-      "image": "https://img2.591.com.tw/house/2025/05/19/174765056274340901.jpg!510x400.jpg",
-      "rent": 5500,
-      "size": "5坪",
-      "floor": "4F/5F",
-      "room_type": "獨立套房",
-      "district": "嘉義市東區",
-      "address": "東區-彌陀路225巷46號",
-      "map_query": "嘉義市東區彌陀路225巷46號",
-      "landmark": "距嘉義縣公車大雅站 1000公尺",
-      "tags": [
-        "屋主直租",
-        "新上架",
-        "拎包入住",
-        "隨時可遷入"
-      ],
-      "updated_text": "7天前更新",
-      "has_balcony": false,
-      "has_floor_window": false,
-      "is_west_district": false,
-      "is_rear_station": false,
-      "is_new": true,
-      "score": 120,
-      "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
-      "detail_checked": true
-    },
-    {
       "id": "591_22403449",
       "source": "591租屋網",
       "title": "義教街優質套房近嘉基/好市多/耐斯",
@@ -1653,7 +1688,7 @@
         "近商圈",
         "隨時可遷入"
       ],
-      "updated_text": "7小時內更新",
+      "updated_text": "22小時內更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": false,
@@ -1661,40 +1696,7 @@
       "is_new": true,
       "score": 120,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
-      "detail_checked": true
-    },
-    {
-      "id": "591_22295319",
-      "source": "591租屋網",
-      "title": "嘉基/地院/市政府/嘉大-忠孝路民權路口(可租補)請詳讀內文",
-      "url": "https://rent.591.com.tw/22295319",
-      "image": "https://img2.591.com.tw/video/cover/2026-07-01/3146959.png!1000x.water2.png",
-      "rent": 5000,
-      "size": "8坪",
-      "floor": "2F/6F",
-      "room_type": "獨立套房",
-      "district": "嘉義市東區",
-      "address": "東區-忠孝路",
-      "map_query": "嘉義市東區忠孝路",
-      "landmark": "距中央噴水站 508公尺",
-      "tags": [
-        "屋主直租",
-        "影片賞屋",
-        "租金補貼",
-        "可報稅",
-        "拎包入住",
-        "近商圈"
-      ],
-      "updated_text": "11小時內更新",
-      "has_balcony": true,
-      "has_floor_window": true,
-      "is_west_district": false,
-      "is_rear_station": false,
-      "is_new": false,
-      "score": 100,
-      "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1702,7 +1704,7 @@
       "source": "591租屋網",
       "title": "城市中寧靜小套房",
       "url": "https://rent.591.com.tw/13251003",
-      "image": "https://img1.591.com.tw/house/2022/09/16/166333654626937601.jpg!510x400.jpg",
+      "image": "https://img2.591.com.tw/house/2022/09/16/166333654626937601.jpg!510x400.jpg",
       "rent": 10000,
       "size": "13坪",
       "floor": "1F/6F",
@@ -1718,7 +1720,7 @@
         "可養寵物",
         "有陽台"
       ],
-      "updated_text": "22天前更新",
+      "updated_text": "23天前更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": true,
@@ -1726,7 +1728,40 @@
       "is_new": false,
       "score": 94,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
+      "detail_checked": true
+    },
+    {
+      "id": "591_22384777",
+      "source": "591租屋網",
+      "title": "獨陽臺🌞6.94坪🌞超值選擇|忠義街",
+      "url": "https://rent.591.com.tw/22384777",
+      "image": "https://img2.591.com.tw/house/2026/11/21/179520136528005009.jpg!510x400.jpg",
+      "rent": 6500,
+      "size": "6.9坪",
+      "floor": "2F/5F",
+      "room_type": "獨立套房",
+      "district": "嘉義市西區",
+      "address": "西區-忠義街3巷",
+      "map_query": "嘉義市西區忠義街3巷",
+      "landmark": "距新光三越遠東站 496公尺",
+      "tags": [
+        "租金補貼",
+        "拎包入住",
+        "近商圈",
+        "有電梯",
+        "隨時可遷入",
+        "有陽台"
+      ],
+      "updated_text": "17小時內更新",
+      "has_balcony": true,
+      "has_floor_window": false,
+      "is_west_district": true,
+      "is_rear_station": false,
+      "is_new": false,
+      "score": 88,
+      "first_seen_date": "2026-11-28",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1734,7 +1769,7 @@
       "source": "591租屋網",
       "title": "⭐星鴻⭐嘉義市西區電梯陽台獨洗套房租屋補助✨",
       "url": "https://rent.591.com.tw/22363865",
-      "image": "https://img2.591.com.tw/house/2026/07/29/178531518810149300.jpg!510x400.jpg",
+      "image": "https://img1.591.com.tw/house/2026/07/29/178531518810149300.jpg!510x400.jpg",
       "rent": 8000,
       "size": "9.3坪",
       "floor": "2F/7F",
@@ -1751,7 +1786,7 @@
         "有電梯",
         "隨時可遷入"
       ],
-      "updated_text": "8小時內更新",
+      "updated_text": "22小時內更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": true,
@@ -1759,7 +1794,7 @@
       "is_new": false,
       "score": 88,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1783,7 +1818,7 @@
         "有電梯",
         "有陽台"
       ],
-      "updated_text": "5小時內更新",
+      "updated_text": "20小時內更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": true,
@@ -1791,7 +1826,7 @@
       "is_new": false,
       "score": 88,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1888,30 +1923,32 @@
       "is_new": false,
       "score": 86,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
-      "id": "591_22295788",
+      "id": "591_22401481",
       "source": "591租屋網",
-      "title": "電梯獨立套房",
-      "url": "https://rent.591.com.tw/22295788",
-      "image": "https://img2.591.com.tw/house/2019/05/29/155912389226408300.jpg!510x400.jpg",
-      "rent": 5900,
-      "size": "4.5坪",
-      "floor": "5F/6F",
+      "title": "近博愛國小/車站/耐斯/嘉基/電梯套房",
+      "url": "https://rent.591.com.tw/22401481",
+      "image": "https://img2.591.com.tw/house/2013/03/01/136212819004628007.jpg!510x400.jpg",
+      "rent": 6700,
+      "size": "6坪",
+      "floor": "3F/8F",
       "room_type": "獨立套房",
       "district": "嘉義市西區",
-      "address": "西區-八德路",
-      "map_query": "嘉義市西區八德路",
-      "landmark": "距世賢八德 531公尺",
+      "address": "西區-松江一街2號",
+      "map_query": "嘉義市西區松江一街2號",
+      "landmark": "距北香湖公園 319公尺",
       "tags": [
-        "拎包入住",
+        "屋主直租",
+        "新上架",
+        "租金補貼",
+        "近商圈",
         "有電梯",
-        "隨時可遷入",
-        "免管理費"
+        "隨時可遷入"
       ],
-      "updated_text": "5小時內更新",
+      "updated_text": "5分鐘內更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": true,
@@ -1944,7 +1981,7 @@
         "近商圈",
         "有電梯"
       ],
-      "updated_text": "10小時內更新",
+      "updated_text": "昨日更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": true,
@@ -1952,7 +1989,7 @@
       "is_new": false,
       "score": 83,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1960,7 +1997,7 @@
       "source": "591租屋網",
       "title": "兆基社會住宅🏠市中心套房，交通便利可租補",
       "url": "https://rent.591.com.tw/22374703",
-      "image": "https://img1.591.com.tw/house/2026/11/19/179505792559084005.jpg!510x400.jpg",
+      "image": "https://img2.591.com.tw/house/2026/11/19/179505792559084005.jpg!510x400.jpg",
       "rent": 7500,
       "size": "10坪",
       "floor": "4F/12F",
@@ -1977,7 +2014,7 @@
         "近商圈",
         "有電梯"
       ],
-      "updated_text": "10小時內更新",
+      "updated_text": "昨日更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": true,
@@ -1985,7 +2022,7 @@
       "is_new": false,
       "score": 83,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -1993,7 +2030,7 @@
       "source": "591租屋網",
       "title": "超優值禁菸套房(網路、數位電視第四台)",
       "url": "https://rent.591.com.tw/22375222",
-      "image": "https://img1.591.com.tw/house/2020/11/01/160418847522808298.jpg!510x400.jpg",
+      "image": "https://img2.591.com.tw/house/2020/11/01/160418847522808298.jpg!510x400.jpg",
       "rent": 7000,
       "size": "10坪",
       "floor": "1F/5F",
@@ -2010,7 +2047,7 @@
         "南北通透",
         "可短租"
       ],
-      "updated_text": "14小時內更新",
+      "updated_text": "5小時內更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": true,
@@ -2018,7 +2055,7 @@
       "is_new": false,
       "score": 81,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -2026,7 +2063,7 @@
       "source": "591租屋網",
       "title": "後火車站商圈｜一樓獨立套房、近興達路、友愛路、有飲水機",
       "url": "https://rent.591.com.tw/22281231",
-      "image": "https://img2.591.com.tw/house/2026/10/03/179101765165708806.jpg!510x400.jpg",
+      "image": "https://img1.591.com.tw/house/2026/10/03/179101765165708806.jpg!510x400.jpg",
       "rent": 7500,
       "size": "8坪",
       "floor": "1F/4F",
@@ -2042,7 +2079,7 @@
         "隨時可遷入",
         "可養寵物"
       ],
-      "updated_text": "4小時內更新",
+      "updated_text": "18小時內更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": true,
@@ -2050,7 +2087,37 @@
       "is_new": false,
       "score": 81,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
+      "detail_checked": true
+    },
+    {
+      "id": "591_22323876",
+      "source": "591租屋網",
+      "title": "嘉義市西區重慶路全新套房",
+      "url": "https://rent.591.com.tw/22323876",
+      "image": "https://img1.591.com.tw/house/2026/11/30/179601207044570609.jpg!510x400.jpg",
+      "rent": 7000,
+      "size": "7.6坪",
+      "floor": "4F/4F",
+      "room_type": "獨立套房",
+      "district": "嘉義市西區",
+      "address": "興嘉首席 西區-重慶路",
+      "map_query": "興嘉首席 嘉義市西區重慶路",
+      "landmark": "",
+      "tags": [
+        "拎包入住",
+        "隨時可遷入",
+        "有陽台"
+      ],
+      "updated_text": "23小時內更新",
+      "has_balcony": true,
+      "has_floor_window": false,
+      "is_west_district": true,
+      "is_rear_station": false,
+      "is_new": false,
+      "score": 80,
+      "first_seen_date": "2026-11-30",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -2084,7 +2151,7 @@
       "source": "591租屋網",
       "title": "獨立出入寧靜住宅區",
       "url": "https://rent.591.com.tw/22396224",
-      "image": "https://img2.591.com.tw/house/2026/07/27/178512983839940900.jpg!510x400.jpg",
+      "image": "https://img1.591.com.tw/house/2026/07/27/178512983839940900.jpg!510x400.jpg",
       "rent": 5300,
       "size": "8坪",
       "floor": "3F/4F",
@@ -2106,38 +2173,7 @@
       "is_new": false,
       "score": 75,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
-      "detail_checked": true
-    },
-    {
-      "id": "591_22310732",
-      "source": "591租屋網",
-      "title": "北興街(可短租)近後火車站套房出租",
-      "url": "https://rent.591.com.tw/22310732",
-      "image": "https://img1.591.com.tw/house/2019/01/06/154678201861353805.jpg!510x400.jpg",
-      "rent": 6900,
-      "size": "10坪",
-      "floor": "4F/4F",
-      "room_type": "獨立套房",
-      "district": "嘉義市西區",
-      "address": "西區-北興街364號",
-      "map_query": "嘉義市西區北興街364號",
-      "landmark": "距嘉義市轉運中心 772公尺",
-      "tags": [
-        "屋主直租",
-        "拎包入住",
-        "隨時可遷入",
-        "可短租"
-      ],
-      "updated_text": "23小時內更新",
-      "has_balcony": false,
-      "has_floor_window": false,
-      "is_west_district": true,
-      "is_rear_station": true,
-      "is_new": false,
-      "score": 75,
-      "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -2158,7 +2194,7 @@
         "租金補貼",
         "隨時可遷入"
       ],
-      "updated_text": "21天前更新",
+      "updated_text": "22天前更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": true,
@@ -2166,7 +2202,7 @@
       "is_new": false,
       "score": 75,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -2188,7 +2224,7 @@
         "拎包入住",
         "隨時可遷入"
       ],
-      "updated_text": "7天前更新",
+      "updated_text": "8天前更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": true,
@@ -2196,7 +2232,7 @@
       "is_new": false,
       "score": 75,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -2228,6 +2264,39 @@
       "score": 58,
       "first_seen_date": "2026-11-28",
       "last_seen_at": "2026-11-29T20:28:01.199361+08:00",
+      "detail_checked": true
+    },
+    {
+      "id": "591_22204057",
+      "source": "591租屋網",
+      "title": "兆基社會住宅🏠近學區、夜市陽台套房，可租補",
+      "url": "https://rent.591.com.tw/22204057",
+      "image": "https://img1.591.com.tw/house/2026/10/19/179239498587427802.jpg!510x400.jpg",
+      "rent": 7000,
+      "size": "9.7坪",
+      "floor": "4F/20F",
+      "room_type": "獨立套房",
+      "district": "嘉義市東區",
+      "address": "東區-彌陀路",
+      "map_query": "嘉義市東區彌陀路",
+      "landmark": "距嘉義縣公車大雅站 960公尺",
+      "tags": [
+        "新上架",
+        "免服務費",
+        "拎包入住",
+        "近商圈",
+        "有電梯",
+        "隨時可遷入"
+      ],
+      "updated_text": "10小時內更新",
+      "has_balcony": true,
+      "has_floor_window": false,
+      "is_west_district": false,
+      "is_rear_station": false,
+      "is_new": false,
+      "score": 58,
+      "first_seen_date": "2026-11-28",
+      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
       "detail_checked": true
     },
     {
@@ -2285,7 +2354,7 @@
         "有電梯",
         "隨時可遷入"
       ],
-      "updated_text": "昨日更新",
+      "updated_text": "3天前更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -2293,7 +2362,7 @@
       "is_new": false,
       "score": 58,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -2316,7 +2385,7 @@
         "隨時可遷入",
         "有陽台"
       ],
-      "updated_text": "20小時內更新",
+      "updated_text": "昨日更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -2324,7 +2393,7 @@
       "is_new": false,
       "score": 58,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -2332,7 +2401,7 @@
       "source": "591租屋網",
       "title": "溫馨獨立大套房~台電收費~廚房~好停汽車~嘉大蘭潭校區",
       "url": "https://rent.591.com.tw/22397364",
-      "image": "https://img2.591.com.tw/house/2023/07/27/169045488185392707.jpg!510x400.jpg",
+      "image": "https://img1.591.com.tw/house/2023/07/27/169045488185392707.jpg!510x400.jpg",
       "rent": 8500,
       "size": "12坪",
       "floor": "4F/12F",
@@ -2349,7 +2418,7 @@
         "隨時可遷入",
         "可開伙"
       ],
-      "updated_text": "10小時內更新",
+      "updated_text": "昨日更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -2357,7 +2426,7 @@
       "is_new": false,
       "score": 58,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -2365,7 +2434,7 @@
       "source": "591租屋網",
       "title": "🌟秒殺快來看~立人商圈_獨洗曬電梯套房_可租補",
       "url": "https://rent.591.com.tw/22382665",
-      "image": "https://img1.591.com.tw/house/2025/11/11/176283003554867902.jpg!510x400.jpg",
+      "image": "https://img2.591.com.tw/house/2025/11/11/176283003554867902.jpg!510x400.jpg",
       "rent": 9000,
       "size": "8坪",
       "floor": "4F/5F",
@@ -2382,7 +2451,7 @@
         "隨時可遷入",
         "可開伙"
       ],
-      "updated_text": "5天前更新",
+      "updated_text": "6天前更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -2390,7 +2459,7 @@
       "is_new": false,
       "score": 58,
       "first_seen_date": "2026-11-29",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -2398,7 +2467,7 @@
       "source": "591租屋網",
       "title": "🌟秒殺快來看~立人商圈_陽台電梯套房_可租補",
       "url": "https://rent.591.com.tw/22382673",
-      "image": "https://img2.591.com.tw/house/2025/11/11/176283015336488603.jpg!510x400.jpg",
+      "image": "https://img1.591.com.tw/house/2025/11/11/176283015336488603.jpg!510x400.jpg",
       "rent": 9000,
       "size": "8坪",
       "floor": "4F/5F",
@@ -2415,7 +2484,7 @@
         "隨時可遷入",
         "可開伙"
       ],
-      "updated_text": "5天前更新",
+      "updated_text": "6天前更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -2423,7 +2492,7 @@
       "is_new": false,
       "score": 58,
       "first_seen_date": "2026-11-29",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -2431,7 +2500,7 @@
       "source": "591租屋網",
       "title": "可炊|宜居首選|乖寵可談|質感空間",
       "url": "https://rent.591.com.tw/22388304",
-      "image": "https://img2.591.com.tw/house/2026/11/22/179530540742120406.jpg!510x400.jpg",
+      "image": "https://img1.591.com.tw/house/2026/11/22/179530540742120406.jpg!510x400.jpg",
       "rent": 8000,
       "size": "8坪",
       "floor": "1F/2F",
@@ -2445,7 +2514,7 @@
         "可養寵物",
         "有陽台"
       ],
-      "updated_text": "9天前更新",
+      "updated_text": "10天前更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -2453,7 +2522,7 @@
       "is_new": false,
       "score": 56,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -2477,7 +2546,7 @@
         "有陽台",
         "可短租"
       ],
-      "updated_text": "19小時內更新",
+      "updated_text": "11小時內更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -2485,7 +2554,7 @@
       "is_new": false,
       "score": 56,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -2542,7 +2611,7 @@
       "is_new": false,
       "score": 50,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -2575,7 +2644,7 @@
       "is_new": false,
       "score": 50,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -2598,7 +2667,7 @@
         "隨時可遷入",
         "有陽台"
       ],
-      "updated_text": "17天前更新",
+      "updated_text": "18天前更新",
       "has_balcony": true,
       "has_floor_window": false,
       "is_west_district": false,
@@ -2606,7 +2675,7 @@
       "is_new": false,
       "score": 50,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -2854,7 +2923,7 @@
         "有電梯",
         "隨時可遷入"
       ],
-      "updated_text": "10小時內更新",
+      "updated_text": "昨日更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": true,
@@ -2862,7 +2931,7 @@
       "is_new": false,
       "score": 38,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -2870,7 +2939,7 @@
       "source": "591租屋網",
       "title": "秀泰影城旁電梯套房",
       "url": "https://rent.591.com.tw/22303346",
-      "image": "https://img2.591.com.tw/house/2026/11/06/179395010080598603.jpg!510x400.jpg",
+      "image": "https://img1.591.com.tw/house/2026/11/06/179395010080598603.jpg!510x400.jpg",
       "rent": 8500,
       "size": "5坪",
       "floor": "4F/5F",
@@ -2884,7 +2953,7 @@
         "有電梯",
         "隨時可遷入"
       ],
-      "updated_text": "12小時內更新",
+      "updated_text": "昨日更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": true,
@@ -2892,7 +2961,7 @@
       "is_new": false,
       "score": 38,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -2914,42 +2983,10 @@
         "租金補貼",
         "拎包入住",
         "近商圈",
-        "有電梯"
-      ],
-      "updated_text": "5天前更新",
-      "has_balcony": false,
-      "has_floor_window": false,
-      "is_west_district": true,
-      "is_rear_station": false,
-      "is_new": false,
-      "score": 38,
-      "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
-      "detail_checked": true
-    },
-    {
-      "id": "591_22358118",
-      "source": "591租屋網",
-      "title": "✨星鴻租管✨金財神大樓｜溫馨大套房｜可租補免服務費",
-      "url": "https://rent.591.com.tw/22358118",
-      "image": "https://img2.591.com.tw/house/2026/11/04/179375699074926900.jpg!510x400.jpg",
-      "rent": 10000,
-      "size": "10坪",
-      "floor": "9F/10F",
-      "room_type": "獨立套房",
-      "district": "嘉義市西區",
-      "address": "西區-西榮街",
-      "map_query": "嘉義市西區西榮街",
-      "landmark": "距嘉義客運中山站 353公尺",
-      "tags": [
-        "免服務費",
-        "可報稅",
-        "拎包入住",
-        "近商圈",
         "有電梯",
         "隨時可遷入"
       ],
-      "updated_text": "10小時內更新",
+      "updated_text": "6天前更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": true,
@@ -2957,7 +2994,7 @@
       "is_new": false,
       "score": 38,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -2988,7 +3025,7 @@
       "is_new": false,
       "score": 30,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -2996,7 +3033,7 @@
       "source": "591租屋網",
       "title": "學生與上班族最佳選擇",
       "url": "https://rent.591.com.tw/22290562",
-      "image": "https://img2.591.com.tw/house/2025/12/10/176534089561237506.jpg!510x400.jpg",
+      "image": "https://img1.591.com.tw/house/2025/12/10/176534089561237506.jpg!510x400.jpg",
       "rent": 5500,
       "size": "8坪",
       "floor": "5F/5F",
@@ -3019,7 +3056,7 @@
       "is_new": false,
       "score": 30,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -3027,7 +3064,7 @@
       "source": "591租屋網",
       "title": "民生南路可寵獨洗曬套房",
       "url": "https://rent.591.com.tw/22286951",
-      "image": "https://img2.591.com.tw/house/2026/10/06/179130063007317704.jpg!510x400.jpg",
+      "image": "https://img1.591.com.tw/house/2026/10/06/179130063007317704.jpg!510x400.jpg",
       "rent": 6500,
       "size": "5坪",
       "floor": "2F/2F",
@@ -3043,7 +3080,7 @@
         "可養寵物",
         "免管理費"
       ],
-      "updated_text": "27天前更新",
+      "updated_text": "28天前更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": true,
@@ -3051,7 +3088,7 @@
       "is_new": false,
       "score": 30,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -3059,7 +3096,7 @@
       "source": "591租屋網",
       "title": "🏠 我有優質套房要出租！｜近文化公園",
       "url": "https://rent.591.com.tw/22323766",
-      "image": "https://img1.591.com.tw/house/2026/10/20/179247353922004008.jpg!510x400.jpg",
+      "image": "https://img2.591.com.tw/house/2026/10/20/179247353922004008.jpg!510x400.jpg",
       "rent": 8500,
       "size": "6坪",
       "floor": "3F/4F",
@@ -3080,7 +3117,7 @@
       "is_new": false,
       "score": 30,
       "first_seen_date": "2026-11-29",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -3102,7 +3139,7 @@
         "有電梯",
         "隨時可遷入"
       ],
-      "updated_text": "10小時內更新",
+      "updated_text": "昨日更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": false,
@@ -3110,7 +3147,7 @@
       "is_new": false,
       "score": 8,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -3132,7 +3169,7 @@
         "有電梯",
         "隨時可遷入"
       ],
-      "updated_text": "9天前更新",
+      "updated_text": "10天前更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": false,
@@ -3140,7 +3177,7 @@
       "is_new": false,
       "score": 8,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -3206,7 +3243,37 @@
       "is_new": false,
       "score": 8,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
+      "detail_checked": true
+    },
+    {
+      "id": "591_22399646",
+      "source": "591租屋網",
+      "title": "頂級歐風精緻套房(近嘉大.嘉工.嘉中)",
+      "url": "https://rent.591.com.tw/22399646",
+      "image": "https://img1.591.com.tw/house/2025/05/19/174765056274340901.jpg!510x400.jpg",
+      "rent": 5500,
+      "size": "5坪",
+      "floor": "4F/5F",
+      "room_type": "獨立套房",
+      "district": "嘉義市東區",
+      "address": "東區-彌陀路225巷46號",
+      "map_query": "嘉義市東區彌陀路225巷46號",
+      "landmark": "距嘉義縣公車大雅站 1000公尺",
+      "tags": [
+        "屋主直租",
+        "拎包入住",
+        "隨時可遷入"
+      ],
+      "updated_text": "7天前更新",
+      "has_balcony": false,
+      "has_floor_window": false,
+      "is_west_district": false,
+      "is_rear_station": false,
+      "is_new": false,
+      "score": 0,
+      "first_seen_date": "2026-11-28",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -3214,7 +3281,7 @@
       "source": "591租屋網",
       "title": "嘉基商圈｜靜巷社區、室內停放機車、出入單純",
       "url": "https://rent.591.com.tw/22316874",
-      "image": "https://img1.591.com.tw/house/2026/11/10/179429986792766501.jpg!510x400.jpg",
+      "image": "https://img2.591.com.tw/house/2026/11/10/179429986792766501.jpg!510x400.jpg",
       "rent": 7000,
       "size": "6坪",
       "floor": "2F/4F",
@@ -3230,7 +3297,7 @@
         "隨時可遷入",
         "可養寵物"
       ],
-      "updated_text": "4小時內更新",
+      "updated_text": "18小時內更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": false,
@@ -3238,7 +3305,7 @@
       "is_new": false,
       "score": 0,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     },
     {
@@ -3261,7 +3328,7 @@
         "近商圈",
         "隨時可遷入"
       ],
-      "updated_text": "19小時內更新",
+      "updated_text": "11小時內更新",
       "has_balcony": false,
       "has_floor_window": false,
       "is_west_district": false,
@@ -3269,7 +3336,7 @@
       "is_new": false,
       "score": 0,
       "first_seen_date": "2026-11-28",
-      "last_seen_at": "2026-11-30T20:04:17.103807+08:00",
+      "last_seen_at": "2026-12-01T10:53:17.805590+08:00",
       "detail_checked": true
     }
   ]
